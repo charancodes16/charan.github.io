@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,123 +8,185 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <style>
-body { 
-  line-height: 1.4;
-  font-size: 16px;
-  padding: 0 10px;
-  margin: 50px auto;
-  max-width: 650px;
-}
+    body {
+      line-height: 1.4;
+      font-size: 16px;
+      padding: 0 10px;
+      margin: 50px auto;
+      max-width: 650px;
+    }
 
-#maincontent {
-  max-width: 42em;
-  margin: 15px auto;
-}
+    #maincontent {
+      max-width: 42em;
+      margin: 20px auto;
+    }
 
-.title-separator {
-  border-bottom: 0.33333px solid rgba(84, 84, 86, 0.34);
-  margin-bottom: 16px;
-}
+    .title-separator {
+      border-bottom: 0.33333px solid rgba(84, 84, 86, 0.34);
+      margin-bottom: 16px;
+    }
 
-.section-title {
-  font-weight: 400;
-  font-size: 20px;
-  color: rgba(60, 60, 67, 0.6);
-}
+    .section-title {
+      font-weight: 400;
+      font-size: 20px;
+      color: rgba(60, 60, 67, 0.6);
+    }
 
-#maincontent p {
-  margin-top: 8px;
-  margin-bottom: 8px;
-}
+    .research-heading {
+      font-size: 20px;
+      font-weight: 600;
+      margin-top: 28px;
+      margin-bottom: 16px;
+    }
 
-#maincontent ul {
-  margin-top: 3px;
-  margin-bottom: 8px;
-}
+    .research-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
 
-.research-list li {
-  margin-bottom: 12px;
-}
+    .research-list li {
+      padding-left: 1.5em;
+      text-indent: -1.5em;
+      margin-bottom: 20px;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
 
-.update-date {
-  font-size: 14px;
-  color: rgba(60, 60, 67, 0.6);
-  margin-bottom: 16px;
-  display: block;
-}
-  </style>	
+    .research-list a {
+      color: #1a0dab;
+      text-decoration: none;
+    }
+
+    .research-list a:hover {
+      text-decoration: underline;
+    }
+
+    .navigation {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .navigation p {
+      margin: 0;
+    }
+
+    .update-date {
+      font-size: 14px;
+      color: rgba(60, 60, 67, 0.6);
+    }
+
+    footer {
+      margin-top: 40px;
+    }
+  </style>
 </head>
 
 <body>
+
 <div>
   <a href="index.html">
     <h1 class="section-title">Charan Pushpanathan</h1>
   </a>
 
   <p style="font-family: 'Courier New', Courier, monospace; font-size: 16px; margin: 8px 0;">
-    <a href="mailto:charanp2@illinois.edu" style="color: #1a0dab; text-decoration: none;">
+    <a href="mailto:charanp2@illinois.edu"
+       style="color: #1a0dab; text-decoration: none;">
       charanp2@illinois.edu
     </a>
   </p>
 
-  <div style="display: flex; align-items: center; gap: 16px;">
-    <p style="margin: 0;"><a href="/Sometimes, I Write.html" target="_blank" rel="noopener noreferrer">[Sometimes I write]</a></p>
-    <p style="margin: 0;"><a href="/files/Charan_CV_2026.pdf" target="_blank" rel="noopener noreferrer">[CV]</a></p>
-    <p style="margin: 0;"><a href="/research.html" target="_blank" rel="noopener noreferrer">[Research]</a></p>
+  <div class="navigation">
+    <p><a href="/Sometimes, I Write.html" target="_blank" rel="noopener noreferrer">[Sometimes I write]</a></p>
+    <p><a href="/files/Charan_CV_2026.pdf" target="_blank" rel="noopener noreferrer">[CV]</a></p>
+    <p><a href="/research.html">[Research]</a></p>
   </div>
 
-  <div style="display: flex; align-items: center; gap: 16px;">
-    <p style="margin: 0;"><a href="https://scholar.google.com/citations?user=NkGKrNYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">[Google scholar]</a></p>
-    <p style="margin: 0;"><a href="https://orcid.org/0009-0009-8889-235X" target="_blank" rel="noopener noreferrer">[Orchid ID]</a></p>
-    <p style="margin: 0;"><a href="https://www.linkedin.com/in/connectwithcharanpp/" target="_blank" rel="noopener noreferrer">[LinkedIn]</a></p>
+  <div class="navigation">
+    <p><a href="https://scholar.google.com/citations?user=NkGKrNYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">[Google Scholar]</a></p>
+    <p><a href="https://orcid.org/0009-0009-8889-235X" target="_blank" rel="noopener noreferrer">[ORCID]</a></p>
+    <p><a href="https://www.linkedin.com/in/connectwithcharanpp/" target="_blank" rel="noopener noreferrer">[LinkedIn]</a></p>
   </div>
 </div>
 
-<div id="maincontent" style="margin-top:20px">
-  <h1 class="header-title">Research</h1>
+<main id="maincontent">
+
+  <h1>Research</h1>
+
+  <!-- Publications -->
+
+  <h2 class="research-heading">Publications</h2>
 
   <ul class="research-list">
+
     <li>
-      2026: <strong>Artificial Intelligence "for the birds".</strong><br>
-      <strong>Charan Pushpanathan Prabavathi</strong>, Michael B. Twidale<br>
-      Research in Progress
+      <strong>Charan Pushpanathan Prabavathi</strong>,
+      Joy Phang, &amp; Michael B. Twidale (2027).
+      Human-computer activity for academic/scholarly writing
+      in the field of HCI: A scoping review.
+      In <em>Proceedings of the 32nd International Conference
+      on Intelligent User Interfaces (IUI '27)</em>.
+      Association for Computing Machinery.
+      <a href="https://doi.org/10.1145/3817122.3872786"
+         target="_blank" rel="noopener noreferrer">https://doi.org/10.1145/3817122.3872786</a>
     </li>
 
     <li>
-      2026: <strong>Research on writing systems</strong><br>
-      <strong>Charan Pushpanathan Prabavathi</strong>, Phaang Joy, Michael B. Twidale<br>
-      Under Review
+      Ya-Fang Lin, Xiaotian Li, Wan-Hsuan Huang,
+      <strong>Charan Pushpanathan Prabavathi</strong>,
+      Jie Cai, &amp; John M. Carroll (2025).
+      Parental collaboration and closeness:
+      Envisioning with new couple parents.
+      In <em>Proceedings of the 2025 ACM Designing
+      Interactive Systems Conference</em>
+      (pp. 2637–2651).
+      Association for Computing Machinery.
+      <a href="https://doi.org/10.1145/3715336.3735837"
+         target="_blank" rel="noopener noreferrer">https://doi.org/10.1145/3715336.3735837</a>
     </li>
 
-    <li>
-      2025: <a href="https://dl.acm.org/doi/10.1145/3715336.3735837"><strong>Parental Collaboration and Closeness: Envisioning with New Couple Parents</strong></a><br>
-      Ya-Fang Lin, Xiaotian Li, Wan-Hsuan Huang, <strong>Charan Pushpanathan Prabavathi</strong>, Jie Cai, John M. Carroll<br>
-      Proceedings of the 2025 ACM Designing Interactive Systems Conference
-    </li>
-
-    <li>
-      2025: <strong>A collaborative system to augment co-parenting closeness</strong><br>
-      Pushpanathan Prabavathi, Charan, Ya-Fang Lin, John M. Carroll<br>
-      Manuscript in preparation
-    </li>
-
-    <li>
-      2025: <strong>Trust and decision-making with explainable AI in immersive technologies: A systematic literature review</strong><br>
-      Chona Hillmer, Yihao Zhou, Ping Xu, Jeffrey S. Schulman Jr, Ting Yu Wu, Chenglin Weng, Siyu Wu, <strong>Charan Pushpanathan Prabavathi</strong><br>
-      Unpublished manuscript
-    </li>
-
-    <li>
-      2022: <strong>Persuasive Design</strong><br>
-      <strong>Charan Pushpanathan Prabavathi</strong><br>
-      Undergraduate work; Awareness Presentation
-    </li>
   </ul>
-</div>
+
+  <!-- Other Research and Unpublished Work -->
+
+  <h2 class="research-heading">Other Research and Unpublished Work</h2>
+
+  <ul class="research-list">
+
+    <li>
+      <strong>Charan Pushpanathan Prabavathi</strong>,
+      Ya-Fang Lin, &amp; John M. Carroll (2025).
+      <em>A collaborative system to augment co-parenting
+      closeness.</em>
+      [Manuscript in preparation].
+    </li>
+
+    <li>
+      Chona Hillmer, Yihao Zhou, Ping Xu,
+      Jeffrey S. Schulman Jr., Ting Yu Wu,
+      Chenglin Weng, Siyu Wu, &amp;
+      <strong>Charan Pushpanathan Prabavathi</strong> (2025).
+      <em>Trust and decision-making with explainable AI
+      in immersive technologies: A systematic literature
+      review.</em>
+      [Unpublished manuscript].
+    </li>
+
+    <li>
+      <strong>Charan Pushpanathan Prabavathi</strong> (2022).
+      <em>Persuasive design.</em>
+      [Undergraduate presentation].
+    </li>
+
+  </ul>
+
+</main>
 
 <footer>
   <p id="copyright"></p>
-  <p id="last-updated"></p>
+  <p id="last-updated" class="update-date"></p>
 </footer>
 
 <script>
@@ -135,9 +198,11 @@ body {
       ? `© ${currentYear} Charan Pushpanathan`
       : `© ${startYear}–${currentYear} Charan Pushpanathan`;
 
-  document.getElementById("copyright").textContent = copyrightText;
+  document.getElementById("copyright").textContent =
+    copyrightText;
 
-  const lastUpdated = "December 2025";
+  const lastUpdated = "December 2026";
+
   document.getElementById("last-updated").textContent =
     `Last updated: ${lastUpdated}`;
 </script>

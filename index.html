@@ -1,4 +1,6 @@
-<html><head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
   <meta charset="UTF-8">
   <title>Charan's Website</title>
   <meta name="description" content="Charan's Information System">
@@ -143,7 +145,66 @@
       margin-left: 0;
     }
   }
-  </style>	
+  /* Expandable biography: works without JavaScript */
+  .bio-details {
+    margin: 16px 0;
+  }
+
+  .bio-details summary {
+    display: inline-block;
+    color: #0000ee;
+    text-decoration: underline;
+    cursor: pointer;
+    font: inherit;
+    list-style: none;
+  }
+
+  .bio-details summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .bio-details summary::marker {
+    content: "";
+  }
+
+  .bio-details summary:focus-visible {
+    outline: 2px solid #1a0dab;
+    outline-offset: 3px;
+  }
+
+  .bio-details .when-open,
+  .bio-details[open] .when-closed {
+    display: none;
+  }
+
+  .bio-details[open] .when-open {
+    display: inline;
+  }
+
+  .bio-content {
+    margin-top: 12px;
+  }
+
+  .content-column {
+    min-width: 0;
+  }
+
+  #maincontent .research-interests {
+    list-style: none;
+    padding: 0;
+    margin: 3px 0 8px;
+  }
+
+  .research-interests li {
+    margin: 0;
+  }
+
+  .research-interests li::before {
+    content: counter(list-item) ") ";
+  }
+  </style>
+</head>
+<body>
 
 <header class="site-header">
   <div class="site-identity">
@@ -159,8 +220,8 @@
     </div>
 
     <div style="display: flex; align-items: center; gap: 16px; margin-top:6px;">
-      <p style="margin: 0;"><a href="https://scholar.google.com/citations?user=NkGKrNYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">[Google scholar]</a></p>
-      <p style="margin: 0;"><a href="https://orcid.org/0009-0009-8889-235X" target="_blank" rel="noopener noreferrer">[Orchid ID]</a></p>
+      <p style="margin: 0;"><a href="https://scholar.google.com/citations?user=NkGKrNYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">[Google Scholar]</a></p>
+      <p style="margin: 0;"><a href="https://orcid.org/0009-0009-8889-235X" target="_blank" rel="noopener noreferrer">[ORCID]</a></p>
       <p style="margin: 0;"><a href="https://www.linkedin.com/in/connectwithcharanpp/" target="_blank" rel="noopener noreferrer">[LinkedIn]</a></p>
     </div>
   </div>
@@ -176,8 +237,6 @@
     <div>USA</div>
   </address>
 </header>
-
-<body>
 <div id="maincontent" style="margin-top:10px">
 
 <div class="content-with-photo">
@@ -190,48 +249,72 @@
       <img src="https://uiaa.org/wp-content/uploads/2017/11/WEB_ATQ_BlockIDropShadow-e1511207732186-833x555.jpg" alt="Illinois Logo" class="inline-logo">,
       where I am advised by
       <a href="https://ischool.illinois.edu/people/michael-twidale" target="_blank" rel="noopener noreferrer">Dr. Michael B. Twidale</a>.
-      My research interests lie at the intersection of Human-Computer Interaction, CSCW, artificial intelligence,
-      design research, and the learning sciences.
-      
-      <p>Here are the topics I have been researching and thinking about recently. I am particularly interested in:</p>
+    </p>
 
-        <ol>
-           <li>
-              <strong>Mental Models:</strong> A person's own understanding, knowledge representation or picture of how something works in their mind (e.g., a task, a genre, or a system). For e.g., some people think that deleting an app from their phone also deletes their account, even though the account still exists online.
-            </li>
+    <p>
+      My research interests lie at the intersection of Human-Computer Interaction (HCI),
+      the cognitive and learning sciences, Computer-Supported Cooperative Work (CSCW),
+      and design research. Broadly, I am interested in how people think, learn, and make sense
+      of things, particularly in their interactions with technology.
+    </p>
 
-            <li>
-              <strong>Sciences of Intelligence:</strong> The study of intelligence in all its forms. Sometimes, I feel that "intelligence" is too broad or vague a topic to discuss directly. However, the term does a lot of conceptual heavy lifting because studying intelligence often leads us to more concrete and productive questions about learning, thinking, problem-solving, and interaction.
-            </li>
-          </ol>
+    <p>I am particularly interested in:</p>
 
-      <p>
-        Prior to doctoral studies at UIUC, I hold a master's degree in Informatics at <a href="https://ist.psu.edu" target="_blank" rel="noopener noreferrer">College of Information Sciences and Technology</a> at <a href="https://www.psu.edu" target="_blank" rel="noopener noreferrer">Pennsylvania State University</a> (Main campus; university park), where I was advised by
-        <a href="https://jcarroll.ist.psu.edu" target="_blank" rel="noopener noreferrer">Dr. John M. Carroll</a> at <a href="https://cil.ist.psu.edu/" target="_blank" rel="noopener noreferrer">The Collaboration and Innovation Laboratory (CIL)</a> group on HCI, synergies, CSCW and design research. Also I studied under
-        <a href="https://www.frankritter.com/ritter-bio.html" target="_blank" rel="noopener noreferrer">Frank Ritter</a>,
-        <a href="https://ist.psu.edu/directory/xuz14" target="_blank" rel="noopener noreferrer">Xialong Zhang</a>, and
-        <a href="https://crowd.ist.psu.edu" target="_blank" rel="noopener noreferrer">Kenneth Huang</a>.
-      </p>
+    <ol class="research-interests">
+      <li><strong>Mental Models:</strong> How people understand things and how their understanding changes.</li>
+      <li><strong>Conceptions and Conceptual Change:</strong> How people form and revise their ideas.</li>
+      <li><strong>Metaphors and Language:</strong> How language and metaphors shape the way we think.</li>
+    </ol>
   </div>
 
   <div class="photo-column">
-    <img src="/src/lecture.webp" alt="Charan Pushpanathan">
+    <img src="/src/Macintosh.webp" alt="Charan Pushpanathan">
     <p class="photo-caption">Me and Macintosh '84</p>
   </div>
 </div>
 
 <p>
-  I hold a Bachelor's degree in Computer Science and Engineering from Kumaraguru College of Technology. In between, I worked across user research, and interface design in the fintech and
-  startup ecosystem, including roles at
-  <a href="https://www.hdfcbank.com/" target="_blank" rel="noopener noreferrer">HDFC Bank</a> and
-  <a href="https://www.freecharge.in" target="_blank" rel="noopener noreferrer">Freecharge</a>, backed by
-  <a href="https://www.axisbank.com/" target="_blank" rel="noopener noreferrer">(Axis Bank)</a>.
-  I was also a founding designer at an angel-backed capital markets startup.
+  If you are an undergraduate student at UIUC interested in research on how we think and
+  understand things, feel free to <a href="mailto:charanp2@illinois.edu">reach out</a>!
+  I am always happy to chat about research and opportunities to get involved.
 </p>
 
 <p>
-  Also, if you're an undergrad at UIUC interested in research on How we think and understand things!, feel free to reach out! I'm always happy to chat about research, or opportunities to get involved.
+  I prefer conversations over writing too much about myself here, so feel free to reach out for a chat anytime.
 </p>
+
+<details class="bio-details">
+  <summary>
+    <span class="when-closed">Read more bio</span>
+    <span class="when-open">Read less bio</span>
+  </summary>
+
+  <div class="bio-content">
+    <p>
+      Prior to my doctoral studies at UIUC, I earned a master's degree in Informatics from the
+      <a href="https://ist.psu.edu/" target="_blank" rel="noopener noreferrer">College of Information Sciences and Technology</a>
+      at <a href="https://www.psu.edu/" target="_blank" rel="noopener noreferrer">Pennsylvania State University</a>
+      (University Park), where I was advised by
+      <a href="https://jcarroll.ist.psu.edu/" target="_blank" rel="noopener noreferrer">Dr. John M. Carroll</a>
+      in the <a href="https://cil.ist.psu.edu/" target="_blank" rel="noopener noreferrer">Collaboration and Innovation Laboratory (CIL)</a>.
+      My work there focused on HCI, synergies, CSCW, and design research. I also studied under
+      <a href="https://www.frankritter.com/ritter-bio.html" target="_blank" rel="noopener noreferrer">Frank Ritter</a>,
+      <a href="https://ist.psu.edu/directory/xuz14" target="_blank" rel="noopener noreferrer">Xialong Zhang</a>, and
+      <a href="https://crowd.ist.psu.edu/" target="_blank" rel="noopener noreferrer">Kenneth Huang</a>.
+    </p>
+
+    <p>
+      I hold a bachelor's degree in Computer Science and Engineering from Kumaraguru College of Technology (Affil. AU), India.
+      During my undergraduate studies, I worked in user research and interface design
+      across the fintech and startup ecosystem, including roles at
+      <a href="https://www.hdfcbank.com/" target="_blank" rel="noopener noreferrer">HDFC Bank</a> and
+      <a href="https://www.freecharge.in/" target="_blank" rel="noopener noreferrer">Freecharge</a>, backed by
+      <a href="https://www.axisbank.com/" target="_blank" rel="noopener noreferrer">Axis Bank</a>.
+      I was also a founding designer at an angel-backed capital markets startup.
+    </p>
+
+  </div>
+</details>
 
 <div class="columns-container" style="
     display: grid;
@@ -266,6 +349,8 @@
     </div>
 </div>
 
+</div> <!-- end maincontent -->
+
 <footer>
   <p id="copyright"></p>
   <p id="last-updated"></p>
@@ -284,7 +369,7 @@
   document.getElementById("copyright").textContent = copyrightText;
 
   // ---- LAST UPDATED ----
-  const lastUpdated = "December 2025";  // Change only when you push an update
+  const lastUpdated = "December 2026";  // Change only when you push an update
   document.getElementById("last-updated").textContent =
     `Last updated: ${lastUpdated}`;
 </script>
