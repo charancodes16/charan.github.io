@@ -202,6 +202,14 @@
   .research-interests li::before {
     content: counter(list-item) ") ";
   }
+
+  .photo-details {
+  margin: 0;
+    }
+
+.photo-content {
+  margin-top: 10px;
+    }
   </style>
 </head>
 <body>
@@ -268,9 +276,19 @@
   </div>
 
   <div class="photo-column">
-    <img src="/src/Macintosh.webp" alt="Charan Pushpanathan">
-    <p class="photo-caption">Me and Macintosh '84</p>
-  </div>
+  <details class="bio-details photo-details">
+    <summary>
+      <span class="when-closed">Me and Macintosh '84</span>
+      <span class="when-open">Hide photo</span>
+    </summary>
+
+    <div class="photo-content">
+      <img src="/src/lecture.webp"
+           alt="Charan with a 1984 Macintosh"
+           loading="lazy">
+    </div>
+  </details>
+</div>
 </div>
 
 <p>
